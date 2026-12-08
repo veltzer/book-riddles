@@ -35,6 +35,8 @@ severity = 5
 severity = 5
 [TestingAndDebugging::RequireUseWarnings]
 severity = 5
+[ValuesAndExpressions::ProhibitCommaSeparatedStatements]
+severity = 5
 [ValuesAndExpressions::ProhibitConstantPragma]
 severity = 5
 [ValuesAndExpressions::ProhibitMixedBooleanOperators]
