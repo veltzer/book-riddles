@@ -2,3 +2,24 @@
 # Severity 5 is the "must fix" level; lower the number to tighten the net.
 severity = 5
 verbose = %f:%l:%c: [%p] %m\n
+
+# Policies of severity 4 that iperlcritic implements, raised to the
+# threshold one by one. When all 28 are in, this list becomes `severity = 4`.
+[BuiltinFunctions::RequireBlockGrep]
+severity = 5
+[BuiltinFunctions::RequireBlockMap]
+severity = 5
+[ControlStructures::ProhibitLabelsWithSpecialBlockNames]
+severity = 5
+[ControlStructures::ProhibitYadaOperator]
+severity = 5
+[InputOutput::ProhibitOneArgSelect]
+severity = 5
+[InputOutput::ProhibitReadlineInForLoop]
+severity = 5
+[Modules::ProhibitMultiplePackages]
+severity = 5
+[Modules::RequireEndWithOne]
+severity = 5
+[ValuesAndExpressions::ProhibitConstantPragma]
+severity = 5
