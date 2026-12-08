@@ -2,12 +2,3 @@
 # Severity 4 and up; lower the number to tighten the net.
 severity = 4
 verbose = %f:%l:%c: [%p] %m\n
-
-# Three policies of severity 4 wait for a decision
-# (fleet: docs/lint-tightening-plan.md, decision 10).
-# The teaching examples read <STDIN> on purpose.
-[-InputOutput::ProhibitExplicitStdin]
-# perl-meta's methods are named read, write, print, push, next.
-[-Subroutines::ProhibitBuiltinHomonyms]
-# 2,354 subs in perl-meta end without a return, and it has no tests.
-[-Subroutines::RequireFinalReturn]
