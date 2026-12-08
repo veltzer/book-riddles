@@ -25,9 +25,19 @@ severity = 5
 severity = 5
 [Modules::RequireExplicitPackage]
 severity = 5
+[Objects::ProhibitIndirectSyntax]
+severity = 5
 [TestingAndDebugging::ProhibitNoWarnings]
+severity = 5
+[TestingAndDebugging::ProhibitProlongedStrictureOverride]
 severity = 5
 [TestingAndDebugging::RequireUseWarnings]
 severity = 5
 [ValuesAndExpressions::ProhibitConstantPragma]
+severity = 5
+[ValuesAndExpressions::ProhibitMixedBooleanOperators]
+severity = 5
+[Variables::ProhibitAugmentedAssignmentInDeclaration]
+severity = 5
+[Variables::ProhibitMatchVars]
 severity = 5
