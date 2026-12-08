@@ -1,6 +1,7 @@
 #!/usr/bin/perl -w
 
 use strict;
+use warnings;
 use diagnostics;
 
 # This shows how to find in a constant number of arithmetic operations

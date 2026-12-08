@@ -11,6 +11,8 @@ severity = 5
 severity = 5
 [ControlStructures::ProhibitLabelsWithSpecialBlockNames]
 severity = 5
+[ControlStructures::ProhibitUnreachableCode]
+severity = 5
 [ControlStructures::ProhibitYadaOperator]
 severity = 5
 [InputOutput::ProhibitOneArgSelect]
@@ -20,6 +22,12 @@ severity = 5
 [Modules::ProhibitMultiplePackages]
 severity = 5
 [Modules::RequireEndWithOne]
+severity = 5
+[Modules::RequireExplicitPackage]
+severity = 5
+[TestingAndDebugging::ProhibitNoWarnings]
+severity = 5
+[TestingAndDebugging::RequireUseWarnings]
 severity = 5
 [ValuesAndExpressions::ProhibitConstantPragma]
 severity = 5

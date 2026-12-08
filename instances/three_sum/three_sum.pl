@@ -1,6 +1,7 @@
 #!/usr/bin/env perl
 
 use strict;
+use warnings;
 use diagnostics;
 
 # WARNING: this script takes some time to run (about 20 mins).
