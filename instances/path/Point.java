@@ -16,12 +16,12 @@ public class Point {
 		y=iy;
 	}
 	public int getX() {
-		return(x);
+		return x;
 	}
 	public int getY() {
-		return(y);
+		return y;
 	}
 	public String toString() {
-		return(String.valueOf(x)+","+String.valueOf(y));
+		return String.valueOf(x)+","+String.valueOf(y);
 	}
 }

@@ -69,15 +69,15 @@ public class Path {
 				System.out.println("curr is "+curr);
 			}
 		}
-		return(path);
+		return path;
 	}
 	
 	private static int find(Vector<Integer> v,int what,int pos) {
 		for(int i=pos;i<v.size();i++) {
-			if(v.get(i)==what) return(i);
+			if(v.get(i)==what) return i;
 		}
 		assert false;
-		return(-1);
+		return -1;
 	}
 	
 	private static void scramble(Vector<Integer> v) {
@@ -121,7 +121,7 @@ public class Path {
 			Point p=new Point(pathx.get(i),pathy.get(i));
 			ret.add(p);
 		}
-		return(ret);
+		return ret;
 	}
 	
 
