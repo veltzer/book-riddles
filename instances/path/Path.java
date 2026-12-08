@@ -82,7 +82,8 @@ public class Path {
 	
 	private static void scramble(Vector<Integer> v) {
 		for(int i=0;i<100;i++) {
-			int a,b;	
+			int a;
+			int b;	
 			do {
 				a=rnd.nextInt(v.size());
 				b=rnd.nextInt(v.size());
