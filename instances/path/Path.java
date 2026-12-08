@@ -7,7 +7,7 @@ public class Path {
 	static Random rnd=new Random();
 	static boolean debug=false;
 	
-	static Vector<Integer> createPath(int min,int max,int from,int to,int steps,float zero_factor) {
+	static Vector<Integer> createPath(int min,int max,int from,int to,int steps,float zeroFactor) {
 		assert steps>=abs(to-from);
 		assert steps>0;
 		Vector<Integer> v=new Vector<Integer>();
@@ -18,7 +18,7 @@ public class Path {
 			v.add(Integer.valueOf(sign));
 		}
 		int left=steps-climb;
-		float zero=(float)left*zero_factor;
+		float zero=(float)left*zeroFactor;
 		// fill out zeroes according to the zero factor
 		int izero=(int)zero;
 		for(int i=0;i<izero;i++) {
@@ -113,9 +113,9 @@ public class Path {
 	}
 	
 
-	static Vector<Point> createPath2d(Point min,Point max,Point from,Point to,int steps,float zero_factor) {
-		Vector<Integer> pathx=createPath(min.getX(),max.getX(),from.getX(),to.getX(),steps,zero_factor);
-		Vector<Integer> pathy=createPath(min.getY(),max.getY(),from.getY(),to.getY(),steps,zero_factor);
+	static Vector<Point> createPath2d(Point min,Point max,Point from,Point to,int steps,float zeroFactor) {
+		Vector<Integer> pathx=createPath(min.getX(),max.getX(),from.getX(),to.getX(),steps,zeroFactor);
+		Vector<Integer> pathy=createPath(min.getY(),max.getY(),from.getY(),to.getY(),steps,zeroFactor);
 		Vector<Point> ret=new Vector<Point>();
 		for(int i=0;i<steps+1;i++) {
 			Point p=new Point(pathx.get(i),pathy.get(i));
