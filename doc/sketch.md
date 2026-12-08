@@ -30,7 +30,7 @@ def mid ((p1)-(O)+(p2)-(O))/2+(O)
 ```
 
 and then use mid in your calculations. Yes - it is ugly.
-You cannot passoff arithmetical expressions of this sort directly to primitive functions since they
+You cannot pass off arithmetical expressions of this sort directly to primitive functions since they
 expect to receive computed values. Precompute and put into temporary variables and then pass those
 off.
 
