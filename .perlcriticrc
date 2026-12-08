@@ -1,51 +1,13 @@
 # perlcritic config, shared fleet-wide (rsmultigit check same).
-# Severity 5 is the "must fix" level; lower the number to tighten the net.
-severity = 5
+# Severity 4 and up; lower the number to tighten the net.
+severity = 4
 verbose = %f:%l:%c: [%p] %m\n
 
-# Policies of severity 4 that iperlcritic implements, raised to the
-# threshold one by one. When all 28 are in, this list becomes `severity = 4`.
-[BuiltinFunctions::RequireBlockGrep]
-severity = 5
-[BuiltinFunctions::RequireBlockMap]
-severity = 5
-[ControlStructures::ProhibitLabelsWithSpecialBlockNames]
-severity = 5
-[ControlStructures::ProhibitUnreachableCode]
-severity = 5
-[ControlStructures::ProhibitYadaOperator]
-severity = 5
-[InputOutput::ProhibitOneArgSelect]
-severity = 5
-[InputOutput::ProhibitReadlineInForLoop]
-severity = 5
-[Modules::ProhibitAutomaticExportation]
-severity = 5
-[Modules::ProhibitMultiplePackages]
-severity = 5
-[Modules::RequireEndWithOne]
-severity = 5
-[Modules::RequireExplicitPackage]
-severity = 5
-[Objects::ProhibitIndirectSyntax]
-severity = 5
-[TestingAndDebugging::ProhibitNoWarnings]
-severity = 5
-[TestingAndDebugging::ProhibitProlongedStrictureOverride]
-severity = 5
-[TestingAndDebugging::RequireUseWarnings]
-severity = 5
-[ValuesAndExpressions::ProhibitCommaSeparatedStatements]
-severity = 5
-[ValuesAndExpressions::ProhibitConstantPragma]
-severity = 5
-[ValuesAndExpressions::ProhibitMixedBooleanOperators]
-severity = 5
-[Variables::ProhibitAugmentedAssignmentInDeclaration]
-severity = 5
-[Variables::ProhibitMatchVars]
-severity = 5
-[Variables::RequireLocalizedPunctuationVars]
-severity = 5
-[Variables::RequireNegativeIndices]
-severity = 5
+# Three policies of severity 4 wait for a decision
+# (fleet: docs/lint-tightening-plan.md, decision 10).
+# The teaching examples read <STDIN> on purpose.
+[-InputOutput::ProhibitExplicitStdin]
+# perl-meta's methods are named read, write, print, push, next.
+[-Subroutines::ProhibitBuiltinHomonyms]
+# 2,354 subs in perl-meta end without a return, and it has no tests.
+[-Subroutines::RequireFinalReturn]

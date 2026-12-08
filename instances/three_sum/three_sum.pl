@@ -57,7 +57,7 @@ my $combinat = Math::Combinatorics->new(count => $series_size,
 );
 
 sub sum {
-	my($arr)=$_[0];
+	my($arr)=@_;
 	#print $arr."\n";
 	my($sum)=0;
 	for(my($i)=0;$i<=$#$arr;$i++) {
