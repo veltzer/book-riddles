@@ -19,6 +19,8 @@ severity = 5
 severity = 5
 [InputOutput::ProhibitReadlineInForLoop]
 severity = 5
+[Modules::ProhibitAutomaticExportation]
+severity = 5
 [Modules::ProhibitMultiplePackages]
 severity = 5
 [Modules::RequireEndWithOne]
@@ -40,4 +42,8 @@ severity = 5
 [Variables::ProhibitAugmentedAssignmentInDeclaration]
 severity = 5
 [Variables::ProhibitMatchVars]
+severity = 5
+[Variables::RequireLocalizedPunctuationVars]
+severity = 5
+[Variables::RequireNegativeIndices]
 severity = 5
