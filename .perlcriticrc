@@ -114,8 +114,11 @@ severity = 4
 [ValuesAndExpressions::RequireQuotedHeredocTerminator]
 severity = 4
 
+# The packages whose variables are their documented interface (perl-meta
+# reads and sets them), declared to the policy rather than hidden from it.
 [Variables::ProhibitPackageVars]
 severity = 4
+add_packages = BerkeleyDB Error Mail::Sendmail Parse::RecDescent Tk
 
 [Variables::ProhibitReusedNames]
 severity = 4
