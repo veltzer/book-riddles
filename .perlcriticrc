@@ -7,3 +7,8 @@ verbose = %f:%l:%c: [%p] %m\n
 # reads and sets them), declared to the policy rather than hidden from it.
 [Variables::ProhibitPackageVars]
 add_packages = BerkeleyDB Error Mail::Sendmail Parse::RecDescent Tk
+
+# Private methods a library calls back (Class::DBI's _croak, which
+# Meta::Class::DBI overrides), declared to the policy as used.
+[Subroutines::ProhibitUnusedPrivateSubroutines]
+allow = _croak
