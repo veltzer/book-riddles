@@ -1,4 +1,127 @@
 # perlcritic config, shared fleet-wide (rsmultigit check same).
-# Severity 4 and up; lower the number to tighten the net.
+# Severity 4 and up, plus the policies of severity 3 that iperlcritic
+# implements, each raised to 4 below. The other five of severity 3 read
+# regular expressions with PPIx::Regexp, which iperlcritic does not have
+# yet; when it does, these sections give way to "severity = 3".
 severity = 4
 verbose = %f:%l:%c: [%p] %m\n
+
+[BuiltinFunctions::ProhibitComplexMappings]
+severity = 4
+
+[BuiltinFunctions::ProhibitLvalueSubstr]
+severity = 4
+
+[BuiltinFunctions::ProhibitShiftRef]
+severity = 4
+
+[BuiltinFunctions::ProhibitUniversalCan]
+severity = 4
+
+[BuiltinFunctions::ProhibitUniversalIsa]
+severity = 4
+
+[BuiltinFunctions::ProhibitVoidGrep]
+severity = 4
+
+[BuiltinFunctions::ProhibitVoidMap]
+severity = 4
+
+[BuiltinFunctions::RequireSimpleSortBlock]
+severity = 4
+
+[ClassHierarchies::ProhibitAutoloading]
+severity = 4
+
+[ClassHierarchies::ProhibitExplicitISA]
+severity = 4
+
+[CodeLayout::ProhibitHardTabs]
+severity = 4
+
+[ControlStructures::ProhibitCascadingIfElse]
+severity = 4
+
+[ControlStructures::ProhibitDeepNests]
+severity = 4
+
+[ControlStructures::ProhibitNegativeExpressionsInUnlessAndUntilConditions]
+severity = 4
+
+[ErrorHandling::RequireCarping]
+severity = 4
+
+[ErrorHandling::RequireCheckingReturnValueOfEval]
+severity = 4
+
+[InputOutput::ProhibitBacktickOperators]
+severity = 4
+
+[InputOutput::ProhibitJoinedReadline]
+severity = 4
+
+[InputOutput::RequireCheckedOpen]
+severity = 4
+
+[Miscellanea::ProhibitFormats]
+severity = 4
+
+[Miscellanea::ProhibitUnrestrictedNoCritic]
+severity = 4
+
+[Modules::ProhibitConditionalUseStatements]
+severity = 4
+
+[Modules::ProhibitExcessMainComplexity]
+severity = 4
+
+[NamingConventions::ProhibitAmbiguousNames]
+severity = 4
+
+[RegularExpressions::ProhibitCaptureWithoutTest]
+severity = 4
+
+[Subroutines::ProhibitExcessComplexity]
+severity = 4
+
+[Subroutines::ProhibitManyArgs]
+severity = 4
+
+[Subroutines::ProtectPrivateSubs]
+severity = 4
+
+[TestingAndDebugging::RequireTestLabels]
+severity = 4
+
+[ValuesAndExpressions::ProhibitComplexVersion]
+severity = 4
+
+[ValuesAndExpressions::ProhibitImplicitNewlines]
+severity = 4
+
+[ValuesAndExpressions::ProhibitMismatchedOperators]
+severity = 4
+
+[ValuesAndExpressions::ProhibitQuotesAsQuotelikeOperatorDelimiters]
+severity = 4
+
+[ValuesAndExpressions::ProhibitSpecialLiteralHeredocTerminator]
+severity = 4
+
+[ValuesAndExpressions::ProhibitVersionStrings]
+severity = 4
+
+[ValuesAndExpressions::RequireQuotedHeredocTerminator]
+severity = 4
+
+[Variables::ProhibitPackageVars]
+severity = 4
+
+[Variables::ProhibitReusedNames]
+severity = 4
+
+[Variables::ProtectPrivateVars]
+severity = 4
+
+[Variables::RequireInitializationForLocalVars]
+severity = 4

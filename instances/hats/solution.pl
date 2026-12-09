@@ -2,6 +2,7 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 # this tests the solution to the hats riddle
 
@@ -40,17 +41,17 @@ for(my($cycle)=0;$cycle<$cycles;$cycle++) {
 		}
 	}
 	# closeness
-	my(@close)=[];
+	my(@closeness)=[];
 	for(my($i)=0;$i<$num_people;$i++) {
-		$close[$i]=$guess[$i]-$hats[$i];
-		if($close[$i]<0) {
-			$close[$i]+=$num_people;
+		$closeness[$i]=$guess[$i]-$hats[$i];
+		if($closeness[$i]<0) {
+			$closeness[$i]+=$num_people;
 		}
 	}
-	print join(' ',@close)."\n";
+	print join(' ',@closeness)."\n";
 	# print number of successes
 	print "$cycle: $succ\n";
 	if($succ!=1) {
-		die("bad success");
+		croak("bad success");
 	}
 }
